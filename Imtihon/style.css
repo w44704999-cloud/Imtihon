@@ -1,0 +1,55 @@
+.hh1{
+background-color: aquamarine;
+text-align: center;
+border: 5px solid red;
+border-radius: 70px;
+}
+.ff1{
+color: brown;
+}
+.qq1{
+color: green;
+background-color: yellow;
+text-align: center;
+}
+.img{
+width: 750px;
+}
+.omg{
+width: 690px;
+}
+.hh2{
+    color: green;
+}
+.label{
+    width: 300px;
+}
+table,
+th,
+td{
+border: 2px solid black;
+border-collapse: collapse;
+}
+th,
+td {
+    width: 1000px;
+    height: 60px;
+    text-align: center;
+}
+.red{
+background-color: red;
+color: aliceblue;
+}
+.black{
+    width: 2000px;
+background-color: black;
+color: aliceblue;
+}
+.green{
+background-color: green;
+color: aliceblue;
+}
+.blue{
+background-color: blue;
+color: aliceblue;
+}
